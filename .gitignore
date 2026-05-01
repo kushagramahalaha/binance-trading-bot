@@ -1,0 +1,16 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env_venv/
+
+# Environment Variables (CRITICAL: Do not push real keys!)
+.env
+
+# Python Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS Files
+.DS_Store
